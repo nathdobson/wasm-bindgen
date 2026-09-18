@@ -28,7 +28,7 @@
 #![cfg_attr(not(feature = "std"), no_std)]
 #![cfg_attr(target_feature = "atomics", feature(thread_local))]
 #![cfg_attr(target_feature = "atomics", feature(stdarch_wasm_atomic_wait))]
-
+#![allow(deprecated)]
 extern crate alloc;
 
 use alloc::string::String;
